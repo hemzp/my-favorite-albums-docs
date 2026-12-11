@@ -1,0 +1,85 @@
+:root {
+  --theme-color: #2b6cb0;
+  --user: #0f766e;
+  --user-bg: #e6f4f1;
+  --dev: #6b46c1;
+  --dev-bg: #f0ebfa;
+  --both: #4a5568;
+  --both-bg: #edf2f7;
+}
+
+/* Audience banner at the top of each page */
+.audience {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.85em;
+  font-weight: 600;
+  margin-bottom: 0.4em;
+}
+.audience.user { color: var(--user); background: var(--user-bg); }
+.audience.dev  { color: var(--dev);  background: var(--dev-bg); }
+.audience.both { color: var(--both); background: var(--both-bg); }
+
+/* Colored left edge on page content, by audience */
+.markdown-section:has(.audience.user) h1 { border-left: 6px solid var(--user); padding-left: 12px; }
+.markdown-section:has(.audience.dev) h1  { border-left: 6px solid var(--dev);  padding-left: 12px; }
+
+/* Two path cards on the home page */
+.paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin: 1.5em 0;
+}
+.path {
+  border-radius: 10px;
+  padding: 18px 20px;
+  border: 2px solid;
+}
+.path.user { border-color: var(--user); background: var(--user-bg); }
+.path.dev  { border-color: var(--dev);  background: var(--dev-bg); }
+.path h3 { margin-top: 0 !important; }
+.path.user h3 { color: var(--user); }
+.path.dev h3  { color: var(--dev); }
+.path ul { margin-bottom: 0.6em; }
+.path .go {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  color: #fff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+.path.user .go { background: var(--user); }
+.path.dev .go  { background: var(--dev); }
+
+/* Sidebar section labels */
+.sidebar-nav > ul > li > p,
+.sidebar-nav > ul > li > strong {
+  font-weight: 700;
+  margin-top: 1em;
+}
+
+/* Figures */
+.markdown-section img {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+.caption {
+  font-size: 0.9em;
+  color: #555;
+  margin-top: -0.4em;
+}
+
+/* Tables */
+.markdown-section table { display: table; width: 100%; }
+.markdown-section td, .markdown-section th { vertical-align: top; }
+
+/* "Result" lines under steps */
+.result {
+  color: #2f855a;
+  font-style: italic;
+}
