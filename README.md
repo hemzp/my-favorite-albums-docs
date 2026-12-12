@@ -33,22 +33,6 @@ This doc set has two guides. Each guide is for a different reader. Pick the guid
 </div>
 </div>
 
-## How to read these docs
-
-Each page starts with a label that names its audience:
-
-- <span class="audience user">Using the App</span> pages are for music fans.
-- <span class="audience dev">Developer Guide</span> pages are for R developers.
-- <span class="audience both">For everyone</span> pages apply to both readers.
-
-Inside each guide, the pages follow the same order:
-
-1. **Concept.** Background that you read once, before you start.
-2. **Task.** Step-by-step procedures and tutorials.
-3. **Reference.** Facts to look up while you work.
-
-Terms such as *ranking*, *rating*, and *EP* have a specific meaning in this app. The [Glossary](glossary.md) defines them.
-
 ## Quick links
 
 | I want to... | Go to |
@@ -62,4 +46,4 @@ Terms such as *ranking*, *rating*, and *EP* have a specific meaning in this app.
 
 ---
 
-*Written by Hemil Patel for ENGL 396, University of Washington, Autumn 2026.*
+*for ENGL 396, University of Washington, Autumn 2026.*
